@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Social</h1>
+    <span>Твій простір для спілкування</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <h2>Ласкаво просимо!</h2>
+      <p>Знайомся, спілкуйся та ділися моментами свого життя.</p>
+      <button onclick="alert('Скоро тут буде реєстрація!')">
+        Почати
+      </button>
+    </section>
+
+    <section class="feed">
+      <h2>Стрічка</h2>
+      <p>Тут з'являтимуться публікації користувачів.</p>
+    </section>
+  </main>
+</body>
+</html>
